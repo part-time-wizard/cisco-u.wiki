@@ -6,8 +6,10 @@ Setup Git:
 ```
 joelmbaker@espressif ~ % git config --global user.name "Joel Baker"  
 joelmbaker@espressif ~ % git config --global user.e-mail "joelmbaker@gmail.com"  
+joelmbaker@espressif ~ % git config --global init.defaultBranch main
 joelmbaker@espressif ~ % git config --global --list  
 user.name=Joel Baker  
 user.e-mail=joelmbaker@gmail.com  
+init.defaultbranch=main
 joelmbaker@espressif ~ %
 ```

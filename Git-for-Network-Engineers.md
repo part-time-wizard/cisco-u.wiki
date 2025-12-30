@@ -11,5 +11,12 @@ joelmbaker@espressif ~ % git config --global --list
 user.name=Joel Baker  
 user.e-mail=joelmbaker@gmail.com  
 init.defaultbranch=main
-joelmbaker@espressif ~ %
+
+! Creates a git repository in the folder passes as an argument.
+joelmbaker@espressif ~ % cd Documents
+joelmbaker@espressif ~ % git init git-series
+Initialized empty Git repository in /Users/joelmbaker/Documents/git-series/.git/
+joelmbaker@espressif Documents % 
+
 ```
+

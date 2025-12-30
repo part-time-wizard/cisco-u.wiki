@@ -73,5 +73,33 @@ joelmbaker@espressif git-series % git status
 On branch main
 nothing to commit, working tree clean
 joelmbaker@espressif git-series % 
+joelmbaker@espressif git-series % echo >> README.md
+joelmbaker@espressif git-series % echo 'Welcome to my first local repository!' >> README.md
+joelmbaker@espressif git-series % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+joelmbaker@espressif git-series % git diff
+diff --git a/README.md b/README.md
+index 9e8201a..7e16aee 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,3 @@
+ # Git Series Readme
++
++Welcome to my first local repository!
+joelmbaker@espressif git-series % git commit -a -m "Update README.md to include welcome message"
+[main let's] Update README.md to include welcome message
+ 1 file changed, 2 insertions(+)
+joelmbaker@espressif git-series % git status
+On branch main
+nothing to commit, working tree clean
+joelmbaker@espressif git-series % 
+
+
 ```
 

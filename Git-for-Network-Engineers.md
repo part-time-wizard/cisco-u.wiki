@@ -142,6 +142,36 @@ joelmbaker@espressif git-series % git status
 On branch main
 nothing to commit, working tree clean
 joelmbaker@espressif git-series % 
+joelmbaker@espressif git-series % git mv devices/switches devices/switch
+joelmbaker@espressif git-series % git mv devices/routers devices/router
+joelmbaker@espressif git-series % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	renamed:    devices/routers -> devices/router
+	renamed:    devices/switches -> devices/switch
+
+joelmbaker@espressif git-series % git commit -m "Remove plural context for switch and router files"
+[main cf6f6e7] Remove plural context for switch and router files
+ Committer: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ rename devices/{routers => router} (100%)
+ rename devices/{switches => switch} (100%)
+joelmbaker@espressif git-series % git status
+On branch main
+nothing to commit, working tree clean
+joelmbaker@espressif git-series % 
 
 
 ```

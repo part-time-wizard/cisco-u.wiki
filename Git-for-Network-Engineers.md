@@ -2,6 +2,8 @@ Reference: https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git
 
 Reference: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 
+Reference: https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
+
 Setup Git:  
 ```
 joelmbaker@espressif ~ % git config --global user.name "Joel Baker"  
@@ -202,6 +204,54 @@ On branch main
 nothing to commit, working tree clean
 joelmbaker@espressif git-series % 
 
+joelmbaker@espressif git-series % git log
+commit 8b76b5137468a6016a3d2312221453316310be62 (HEAD -> main)
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 19:35:19 2025 -0500
+
+    Remove router devices file
+
+commit cf6f6e7b5aa55d11096bbc986378cfcc752ea8c2
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 19:33:49 2025 -0500
+
+    Remove plural context for switch and router files
+
+commit 8984588c6d9ff5826c217602f07f9779c113d9a5
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 19:31:45 2025 -0500
+
+    Add switches and routers
+
+commit b0dcfbaeb642b729d18474933cc0420d06e0e57a
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 18:10:01 2025 -0500
+
+    Update README.md to include welcome message
+
+commit 1aec028798692d57f5a9a6e416965564c3417a68
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 18:01:49 2025 -0500
+
+    Add new README.md
+joelmbaker@espressif git-series % 
+
+joelmbaker@espressif git-series % git show cf6f6e7b5aa55d11096bbc986378cfcc752ea8c2
+commit cf6f6e7b5aa55d11096bbc986378cfcc752ea8c2
+Author: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Date:   Tue Dec 30 19:33:49 2025 -0500
+
+    Remove plural context for switch and router files
+
+diff --git a/devices/routers b/devices/router
+similarity index 100%
+rename from devices/routers
+rename to devices/router
+diff --git a/devices/switches b/devices/switch
+similarity index 100%
+rename from devices/switches
+rename to devices/switch
+joelmbaker@espressif git-series % 
 
 ```
 

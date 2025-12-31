@@ -100,6 +100,49 @@ On branch main
 nothing to commit, working tree clean
 joelmbaker@espressif git-series % 
 
+oelmbaker@espressif git-series % mkdir devices
+joelmbaker@espressif git-series % echo "sw0.main.office" >> devices/switches
+joelmbaker@espressif git-series % echo "sw1.main.office" >> devices/switches
+joelmbaker@espressif git-series % echo "sw0.branch.office" >> devices/switches
+joelmbaker@espressif git-series % echo "r0.main.office" >> devices/routers
+joelmbaker@espressif git-series % echo "r0.branch.office" >> devices/routers
+joelmbaker@espressif git-series % git status
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	devices/
+
+nothing added to commit but untracked files present (use "git add" to track)
+joelmbaker@espressif git-series % git add devices 
+joelmbaker@espressif git-series % git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   devices/routers
+	new file:   devices/switches
+
+joelmbaker@espressif git-series % git commit -m "Add switches and routers"
+[main 8984588] Add switches and routers
+ Committer: Joel Baker <joelmbaker@espressif.kuekeshome.com>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 5 insertions(+)
+ create mode 100644 devices/routers
+ create mode 100644 devices/switches
+joelmbaker@espressif git-series % git status
+On branch main
+nothing to commit, working tree clean
+joelmbaker@espressif git-series % 
+
 
 ```
 
